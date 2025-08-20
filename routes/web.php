@@ -12,3 +12,4 @@ Route::get('/saludo', function ()
     }
 ); 
 Route::view('/inicio','inicio');
+Route::view('/plantilla','plantilla');
